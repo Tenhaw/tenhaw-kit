@@ -25,7 +25,7 @@
     "@types/react-dom": "^19.0.0",
     "typescript": "^5.9.0",
     "vitest": "^3.2.0",
-    "@playwright/test": "^1.56.0"
+    "@playwright/test": "^1.65.2"
   },
   "license": "MIT",
   "author": "Tenhaw (https://tenhaw.com)",
